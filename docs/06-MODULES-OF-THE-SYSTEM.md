@@ -17,7 +17,7 @@ ShopSphere is divided into eight modules. Each module groups related functions, 
 
 ## 6.2 API Conventions
 
-- **Base URL:** `http://localhost:5000/api/v1`
+- **Base URL:** [`http://localhost:5000/api/v1`](https://smart-stay-todo.onrender.com/)
 - **Authentication:** `Authorization: Bearer <access_token>` on every endpoint except those marked *Public*.
 - **Machine-readable specification:** [`openapi.yaml`](openapi.yaml) (OpenAPI 3.0).
 - **Errors** use the same structure on every endpoint:
